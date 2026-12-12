@@ -1,0 +1,18 @@
+--- a/vaeljs-quickjs-sys/quickjs/quickjs.c
++++ b/vaeljs-quickjs-sys/quickjs/quickjs.c
+@@ -32447,6 +32447,7 @@
+ 
+ static void js_set_module_evaluated(JSContext *ctx, JSModuleDef *m)
+ {
++    m->async_evaluation = false;
+     m->status = JS_MODULE_STATUS_EVALUATED;
+     if (!JS_IsUndefined(m->promise)) {
+         JSValue ret_val;
+@@ -32577,7 +32578,6 @@
+     assert(module->status == JS_MODULE_STATUS_EVALUATING_ASYNC);
+     assert(!module->eval_has_exception);
+     assert(module->async_evaluation);
+-    module->async_evaluation = false;
+     js_set_module_evaluated(ctx, module);
+ 
+     exec_list->tab = NULL;

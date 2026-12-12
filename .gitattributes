@@ -1,0 +1,4 @@
+# Keep packaged upstream bytes, including original whitespace, verbatim.
+vaeljs-quickjs-sys/** -text -whitespace
+vaeljs-rquickjs-core/** -text -whitespace
+patches/*.patch -whitespace
