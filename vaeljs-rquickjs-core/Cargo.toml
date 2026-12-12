@@ -1,7 +1,7 @@
 [package]
 edition = "2021"
 name = "vaeljs-rquickjs-core"
-version = "0.15.1"
+version = "0.0.0-alpha.0"
 authors = [
     "Mees Delzenne <mees.delzenne@gmail.com>",
     "K. <kayo@illumium.org>",
@@ -132,7 +132,7 @@ default-features = false
 
 [dependencies.rquickjs-sys]
 package = "vaeljs-quickjs-sys"
-version = "=0.15.1"
+version = "=0.0.0-alpha.0"
 path = "../vaeljs-quickjs-sys"
 default-features = false
 

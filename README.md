@@ -7,8 +7,8 @@ VaelJS Lite. It mirrors the published `rquickjs-sys` and `rquickjs-core`
 including QuickJS-NG **0.18.0**, pregenerated target bindings, WASI libc, and
 the Wasm shim. The Rust sources and public C API are unchanged.
 
-- `vaeljs-quickjs-sys` 0.15.1 contains QuickJS-NG and its raw Rust bindings.
-- `vaeljs-rquickjs-core` 0.15.1 contains the safe bindings and uses the forked sys
+- `vaeljs-quickjs-sys` 0.0.0-alpha.0 contains QuickJS-NG and its raw Rust bindings.
+- `vaeljs-rquickjs-core` 0.0.0-alpha.0 contains the safe bindings and uses the forked sys
   crate. Lite uses core directly under the dependency alias `rquickjs` with
   `loader` and `std`; it does not need the facade.
 

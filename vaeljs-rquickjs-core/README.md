@@ -2,14 +2,14 @@
 
 Safe Rust bindings for NeoTales' patched [QuickJS-NG] 0.18.0. The Rust API is
 unchanged from [`rquickjs-core` 0.15.0][upstream]; this crate uses
-`vaeljs-quickjs-sys` `=0.15.1` for the engine. It is the core crate, not the
+`vaeljs-quickjs-sys` `=0.0.0-alpha.0` for the engine. It is the core crate, not the
 upstream `rquickjs` facade that re-exports macros.
 
 Use the same dependency alias and features as VaelJS Lite:
 
 ```toml
 [dependencies]
-rquickjs = { package = "vaeljs-rquickjs-core", version = "=0.15.1", default-features = false, features = ["loader", "std"] }
+rquickjs = { package = "vaeljs-rquickjs-core", version = "=0.0.0-alpha.0", default-features = false, features = ["loader", "std"] }
 ```
 
 Do not link this fork and the stock `rquickjs` engine into the same binary.

@@ -8,7 +8,7 @@ Use the safe core crate as VaelJS Lite does, unless you need raw FFI:
 
 ```toml
 [dependencies]
-rquickjs = { package = "vaeljs-rquickjs-core", version = "=0.15.1", default-features = false, features = ["loader", "std"] }
+rquickjs = { package = "vaeljs-rquickjs-core", version = "=0.0.0-alpha.0", default-features = false, features = ["loader", "std"] }
 ```
 
 The fork and stock `rquickjs-sys` both emit `libquickjs.a` with the same

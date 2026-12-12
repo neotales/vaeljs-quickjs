@@ -1,7 +1,7 @@
 [package]
 edition = "2021"
 name = "vaeljs-quickjs-sys"
-version = "0.15.1"
+version = "0.0.0-alpha.0"
 authors = ["Mees Delzenne <mees.delzenne@gmail.com>"]
 build = "build.rs"
 autolib = false
