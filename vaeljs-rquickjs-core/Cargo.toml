@@ -12,7 +12,7 @@ autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "High-level Rust bindings for NeoTales' patched QuickJS-NG, forked from rquickjs-core 0.15.0"
+description = "Safe bindings to NeoTales-patched QuickJS-NG 0.18.0; MIT fork of DelSkayn/rquickjs-core 0.15.0 (65683b3)"
 readme = "README.md"
 keywords = [
     "quickjs",
@@ -23,7 +23,7 @@ keywords = [
 ]
 categories = ["api-bindings"]
 license = "MIT"
-repository = "https://github.com/DelSkayn/rquickjs.git"
+repository = "https://github.com/neotales/vaeljs-quickjs"
 
 [package.metadata.docs.rs]
 features = [

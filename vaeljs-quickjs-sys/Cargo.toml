@@ -2,7 +2,6 @@
 edition = "2021"
 name = "vaeljs-quickjs-sys"
 version = "0.15.1"
-links = "vaeljs_quickjs"
 authors = ["Mees Delzenne <mees.delzenne@gmail.com>"]
 build = "build.rs"
 autolib = false
@@ -10,7 +9,7 @@ autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "NeoTales patched QuickJS-NG 0.18.0 bindings, forked from rquickjs-sys 0.15.0"
+description = "Raw bindings to NeoTales-patched QuickJS-NG 0.18.0; MIT fork of DelSkayn/rquickjs-sys 0.15.0 (65683b3)"
 readme = "README.md"
 keywords = [
     "quickjs",
@@ -21,7 +20,7 @@ keywords = [
 ]
 categories = ["external-ffi-bindings"]
 license = "MIT"
-repository = "https://github.com/DelSkayn/rquickjs.git"
+repository = "https://github.com/neotales/vaeljs-quickjs"
 
 [features]
 bindgen = ["bindgen-rs"]

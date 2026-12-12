@@ -13,9 +13,9 @@ the Wasm shim. The Rust sources and public C API are unchanged.
   `loader` and `std`; it does not need the facade.
 
 Both fork crates are MIT licensed. Bundled sources retain their original
-licenses and notices. The Cargo `links` name is fork-specific, but the native
-C symbols are unchanged: do not link the fork and stock QuickJS into the same
-binary.
+licenses and notices. Like upstream, the sys crate does not declare Cargo
+`links` metadata. Both builds emit `libquickjs.a` with the same native
+symbols: do not link the fork and stock QuickJS into the same binary.
 
 ## Patches
 

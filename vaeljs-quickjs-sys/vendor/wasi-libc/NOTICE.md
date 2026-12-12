@@ -13,14 +13,23 @@ by `scripts/vendor-wasm-libc.sh`. Do not hand-edit them; re-run the script.
   target; the rest are otherwise unmodified aside from the provenance
   comment the script prepends to each file.
 
-wasi-libc is licensed MIT / Apache-2.0 WITH LLVM-exception / Apache-2.0
-(https://github.com/WebAssembly/wasi-libc/blob/main/LICENSE); wasi-sdk,
-which builds and publishes this compiled artifact, is Apache-2.0 WITH
-LLVM-exception (https://github.com/WebAssembly/wasi-sdk/blob/main/LICENSE).
-Both are permissive with no copyleft terms; only `libc.a`'s object code and
-the headers above are vendored here, not wasi-sdk's clang/LLVM toolchain.
+The [wasi-sdk-24 release](https://github.com/WebAssembly/wasi-sdk/tree/wasi-sdk-24)
+pins [wasi-libc at `b9ef79d7dbd47c6c5bafdae760823467c2f60b70`](https://github.com/WebAssembly/wasi-libc/tree/b9ef79d7dbd47c6c5bafdae760823467c2f60b70).
+Its upstream [license notice](LICENSE) and all three license texts are
+bundled here: [Apache 2.0 with LLVM exceptions](LICENSE-APACHE-LLVM),
+[Apache 2.0](LICENSE-APACHE), and [MIT](LICENSE-MIT). The archive also contains
+code from [cloudlibc](LICENSE-CLOUDLIBC) and [musl](COPYRIGHT-MUSL), whose
+original license notices are bundled, and from Doug Lea's dlmalloc 2.8.6,
+[dedicated to the public domain under CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+wasi-sdk builds and publishes the compiled artifact under
+[Apache 2.0 with LLVM exceptions](https://github.com/WebAssembly/wasi-sdk/blob/wasi-sdk-24/LICENSE).
+Only `libc.a`'s object code and the headers above are vendored here, not
+wasi-sdk's clang/LLVM toolchain.
 
 To update: bump `WASI_SDK_VERSION_MAJOR`/`MINOR` and `WASI_SYSROOT_SHA256`
 at the top of `vendor-wasm-libc.sh` (the checksum is published on the
 release page, https://github.com/WebAssembly/wasi-sdk/releases/tag/wasi-sdk-<major>),
-then re-run `sh scripts/vendor-wasm-libc.sh` from the repo root.
+then re-run `sh scripts/vendor-wasm-libc.sh` from the upstream rquickjs repo
+root. Refresh the bundled license texts from that release's wasi-libc
+revision at the same time.
