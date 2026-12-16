@@ -20,7 +20,7 @@ keywords = [
 ]
 categories = ["external-ffi-bindings"]
 license = "MIT"
-repository = "https://github.com/neotales/vaeljs-quickjs"
+repository = "https://github.com/vaelworks/vaeljs-quickjs"
 
 [features]
 bindgen = ["bindgen-rs"]

@@ -23,7 +23,7 @@ keywords = [
 ]
 categories = ["api-bindings"]
 license = "MIT"
-repository = "https://github.com/neotales/vaeljs-quickjs"
+repository = "https://github.com/vaelworks/vaeljs-quickjs"
 
 [package.metadata.docs.rs]
 features = [

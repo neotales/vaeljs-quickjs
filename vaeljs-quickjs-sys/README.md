@@ -41,6 +41,6 @@ for the bundled sources.
 
 [upstream]: https://github.com/DelSkayn/rquickjs/tree/65683b3eb73a1818287357ddf2c3fddd23d281d4
 [QuickJS-NG]: https://quickjs-ng.github.io/quickjs/
-[0001]: https://github.com/neotales/vaeljs-quickjs/blob/main/patches/0001-tla-clear-async-evaluation.patch
-[0002]: https://github.com/neotales/vaeljs-quickjs/blob/main/patches/0002-tla-rejection-order.patch
-[0003]: https://github.com/neotales/vaeljs-quickjs/blob/main/patches/0003-libregexp-v-inclass.patch
+[0001]: https://github.com/vaelworks/vaeljs-quickjs/blob/main/patches/0001-tla-clear-async-evaluation.patch
+[0002]: https://github.com/vaelworks/vaeljs-quickjs/blob/main/patches/0002-tla-rejection-order.patch
+[0003]: https://github.com/vaelworks/vaeljs-quickjs/blob/main/patches/0003-libregexp-v-inclass.patch
